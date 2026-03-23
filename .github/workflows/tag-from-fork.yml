@@ -1,0 +1,13 @@
+name: Test
+
+on:
+  workflow_dispatch: {}
+  push: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: JamieTanna-Mend-testing/github-action-tag-from-fork@v0.1.0
+        with:
+          name: Jamie
